@@ -1,4 +1,13 @@
 {
   "version": 1,
-  "rigs": {}
+  "rigs": {
+    "this_fit": {
+      "git_url": "git@github.com:fragmede/this.fit-gemini.git",
+      "added_at": "2026-01-05T01:58:51.86868-08:00",
+      "beads": {
+        "repo": "",
+        "prefix": "tf"
+      }
+    }
+  }
 }
